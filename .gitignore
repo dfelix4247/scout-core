@@ -1,0 +1,13 @@
+# Environments
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Data related
+*.db
+*.sqlite
+*.sqlite3
+auth.json
+scout-data/
+data/
